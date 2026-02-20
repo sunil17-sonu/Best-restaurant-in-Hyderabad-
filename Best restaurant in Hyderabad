@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Best Restaurant in Hyderabad</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fafafa;
+        }
+        header {
+            background-color: #8B0000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+        img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        a.button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 15px;
+            background: #8B0000;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            background: #8B0000;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Best Restaurant in Hyderabad</h1>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>Paradise Biryani</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Hyderabadi_Chicken_Biryani.jpg" alt="Hyderabad Biryani">
+        <p>
+            Paradise is one of the most famous restaurants in Hyderabad known for its authentic Hyderabadi Biryani.
+        </p>
+        <p><strong>Location:</strong> Secunderabad</p>
+        <p><strong>Average Cost:</strong> ₹600 for two</p>
+        
+        <a class="button" href="https://www.zomato.com/" target="_blank">
+            Order Online
+        </a>
+    </div>
+</div>
+
+<footer>
+    © 2026 Hyderabad Food Guide
+</footer>
+
+</body>
+</html>
